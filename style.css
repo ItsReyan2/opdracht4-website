@@ -1,0 +1,107 @@
+/* Algemene basis */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #111; }
+
+/* Navigatie: blijft bovenaan plakken bij scrollen */
+.site-navbar {
+    min-height: 40px;
+    background: #050505;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.site-navbar .nav-link {
+    color: white;
+    font-weight: 600;
+    padding: 12px 18px;
+}
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active { color: #18b9f4; }
+.account-links .nav-link { text-decoration: underline; }
+
+/* De grote banner */
+.hero {
+    position: relative;
+    min-height: calc(100vh - 40px);
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.18);
+}
+
+/* Zwart tekstblok in de banner */
+.hero-card {
+    position: absolute;
+    z-index: 1;
+    width: min(360px, calc(100% - 40px));
+    padding: 28px;
+    color: white;
+    background: #050505;
+    text-align: right;
+}
+.hero-card h1 {
+    margin: 0 0 24px;
+    font-size: 28px;
+    font-weight: 700;
+}
+.hero-card p { margin-bottom: 18px; line-height: 1.6; }
+.hero-card .btn {
+    background: #08a9e8;
+    border: 0;
+    border-radius: 0;
+    padding: 8px 15px;
+}
+
+/* Elke pagina heeft een andere foto en positie van het tekstblok */
+.page-home .hero {
+    background-image: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=85");
+}
+.page-home .hero-card { right: 5%; bottom: 8%; }
+
+  .page-about .hero {
+background-image: url("./images/about.jpg.png");
+    background-size: cover;
+    background-position: center;
+}
+.page-about .hero-card { top: 10%; left: 5%; text-align: left; }
+
+.page-service .hero {
+    background-image: url("https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=2000&q=85");
+}
+.page-service .hero-card {
+    top: 50%; left: 5%;
+    transform: translateY(-50%);
+    text-align: left;
+}
+
+.page-contact .hero {
+    background-image: url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2000&q=85");
+}
+.page-contact .hero-card { left: 5%; bottom: 8%; text-align: left; }
+
+/* Extra contactinformatie onder de banner */
+.contact-details { background: #f2f2f2; color: #222; padding: 45px 20px; }
+.contact-details h2 { margin-bottom: 20px; }
+
+/* Aanpassing voor kleine schermen */
+@media (max-width: 600px) {
+    .site-navbar .nav-link { padding: 9px 5px; }
+    .hero { min-height: 80vh; }
+    .hero-card {
+        width: calc(100% - 30px);
+        right: 15px !important;
+        left: 15px !important;
+        bottom: 20px !important;
+        top: auto !important;
+        transform: none !important;
+        text-align: left;
+    }
+    .hero-card h1 { font-size: 23px; }
+}

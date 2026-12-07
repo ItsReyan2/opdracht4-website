@@ -1,0 +1,24 @@
+OPDRACHT 4 - NAVBAR EN BANNER
+
+Bestanden:
+- index.html: Home
+- about.html: About
+- service.html: Service
+- contact.html: Contact
+- style.css: vormgeving van alle pagina's
+
+Gebruik:
+1. Pak de ZIP uit.
+2. Open index.html in je browser.
+3. Klik op de menu-links om de andere pagina's te bekijken.
+
+Afbeeldingen:
+De foto's worden in deze basisversie via internet geladen vanuit Unsplash.
+Je hoeft daarom nog geen aparte afbeeldingenmap te maken.
+Je kunt de afbeeldingsadressen bovenaan style.css vervangen door eigen foto's.
+
+Let op:
+De drie Canvas GIF-voorbeelden waren niet toegankelijk zonder Canvas-toegang.
+De pagina's zijn daarom een eigen uitwerking op basis van de opdrachttekst,
+niet een gegarandeerde exacte kopie van de GIF-bewegingen.
+Vervang de voorbeeldcontactgegevens door gegevens die je zelf wilt gebruiken.
