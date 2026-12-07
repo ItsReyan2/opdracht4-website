@@ -66,7 +66,7 @@ body { margin: 0; font-family: Arial, sans-serif; background: #111; }
 .page-home .hero-card { right: 5%; bottom: 8%; }
 
   .page-about .hero {
-background-image: url("./images/about.jpg.png");
+background-image: url("about.jpg.png");
     background-size: cover;
     background-position: center;
 }
